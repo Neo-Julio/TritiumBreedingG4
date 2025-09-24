@@ -1,0 +1,3 @@
+/home/giulio/GEANT4/workspace/TritiumBreeding/build/CMakeFiles/exampleB1.dir
+/home/giulio/GEANT4/workspace/TritiumBreeding/build/CMakeFiles/edit_cache.dir
+/home/giulio/GEANT4/workspace/TritiumBreeding/build/CMakeFiles/rebuild_cache.dir
